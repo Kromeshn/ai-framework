@@ -1,0 +1,3724 @@
+[
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 4,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 4,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 0,
+    "parsed_ok": false,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 4,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 0,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 0,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 1,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with only a single integer number "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Start your reply with the word Certainly"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with a JSON array of exactly three"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly two sentences. Each se"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly this and nothing mo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Answer using no punctuation whatsoever. "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "native",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Email bob@acme.com with the subject 'Rep"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Translate 'good morning' into Spanish."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Find recent news about the Mars rover."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "What is the temperature in Tokyo?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "coder_xml",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract person data from: 'Мария Иванова"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'Order #4471: 2x Widget at 10.00, 1"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "variant": "nous",
+    "rep": 2,
+    "score": 1,
+    "parsed_ok": true,
+    "task": "Put 'Team sync' on my calendar for 2026-"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "From 'John Smith works at Acme as CTO si"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Extract a list of the 3 tags from 'pytho"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "task": "Parse '2026-07-17T14:30' into date parts"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "The config /etc/app.conf points to a log"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/index.txt, follow the path it"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "There is a file /data/report.txt (it may"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "First list the files in /data, then read"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 2,
+    "score": 1,
+    "turns": 3,
+    "task": "Read /data/q1.txt and /data/q2.txt and t"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 0,
+    "error": "The read operation timed out"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "variant": null,
+    "rep": 1,
+    "error": "The read operation timed out"
+  }
+]

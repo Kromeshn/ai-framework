@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: learn
 description: Turn a completed or substantially progressed agent session into a reusable executable workflow and persist the hard-won knowledge in the right artifact. Use when the user invokes /learn or $learn, asks to extract lessons or patterns from the current session, wants a shareable process another agent can execute from scratch, or wants an existing skill or instruction updated based on what worked.
 ---

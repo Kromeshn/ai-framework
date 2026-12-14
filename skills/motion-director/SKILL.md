@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: motion-director
 description: >-
   Создаёт моушн-ролики из документов, материалов проекта, сайта или идеи:

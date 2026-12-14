@@ -1,9 +1,8 @@
 # ai-framework
 
 Персональный фреймворк Agentic Software Development: методология, скиллы и шаблоны проектных файлов.
-Модель — «репа-мать»: источник правды здесь. `/skill-sync` по явной команде
-приводит репозиторную версию скилла и глобальные копии Claude/Codex к
-байт-в-байт одинаковому состоянию. Шаблонные `CLAUDE.md` и `AGENTS.md`
+Репозиторий хранит исходные версии скиллов. По явной команде [`/skill-sync`](skills/skill-sync/SKILL.md) копирует весь каталог скилла в нативные каталоги Codex, Qwen Code и Antigravity CLI и сверяет SHA-256.
+Шаблонные `CLAUDE.md` и `AGENTS.md`
 копируются в корень проекта, `project.gitignore` — туда же как `.gitignore`,
 `_methodology.md` — в `docs/_methodology.md`.
 

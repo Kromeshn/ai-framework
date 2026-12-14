@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: skill-conductor
 description: >
   Create, edit, evaluate, and package agent skills. Use when building a new

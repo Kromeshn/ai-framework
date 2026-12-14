@@ -1,0 +1,1622 @@
+[
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 10,
+    "content_preview": "TCP is reliable and connection-oriented; UDP is faster but unreliable.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "Explain what a REST API is.",
+    "value": 20,
+    "content_preview": "A REST API is a standard for building web services that use HTTP requests to perform CRUD operations on data.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "How do I reverse a string in Python?",
+    "value": 2,
+    "content_preview": "Use `s[::-1]`.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is a hash map?",
+    "value": 10,
+    "content_preview": "A data structure that stores key-value pairs for fast lookup.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What does the `git rebase` command do?",
+    "value": 8,
+    "content_preview": "Reapplies commits on top of another base tip.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "How do I reverse a string in Python?",
+    "value": 1129,
+    "content_preview": "Reversing a string in Python is a fundamental programming task that can be accomplished through several distinct methods, each offering different trade-offs reg",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "Explain what a REST API is.",
+    "value": 1269,
+    "content_preview": "To understand what a REST API is, one must first dissect the term itself, as it represents not just a specific technology or programming language, but rather an",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 1161,
+    "content_preview": "Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) are two of the most fundamental protocols within the Internet Protocol Suite, specifically ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 0,
+    "content_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    return s == s[::-1]\n```",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is a hash map?",
+    "value": 894,
+    "content_preview": "A **hash map**, also frequently referred to as a **hash table**, **map**, or **dictionary** (depending on the programming language), is a fundamental data struc",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 0,
+    "content_preview": "```python\ndef fibonacci(n: int) -> int:\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    \n    a, b = 0, 1\n    for _ in range(2, n + 1):\n   ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 2,
+    "content_preview": "```python\ndef merge_sorted_lists(list1: list, list2: list) -> list:\n    \"\"\"Merge two sorted lists into a single sorted list.\"\"\"\n    merged = []\n    i = j = 0\n  ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 0,
+    "content_preview": "```python\ndef flatten(nested_list):\n    result = []\n    for item in nested_list:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n   ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 3,
+    "content_preview": "```python\ndef count_word_frequencies(text: str) -> dict:\n    \"\"\"Count the frequency of each word in a given text.\"\"\"\n    if not text:\n        return {}\n    \n   ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 13,
+    "content_preview": "```python\ndef fibonacci(n):\n    # Define a function called fibonacci that takes an integer n as input\n    # and returns the nth Fibonacci number\n    \n    # Hand",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 4,
+    "content_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if a given string is a palindrome.\n\n    A palindrome is a string that reads the same forwards and",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 10,
+    "content_preview": "```python\ndef count_word_frequencies(text):\n    \"\"\"\n    Count the frequency of each word in a given text string.\n\n    This function takes a text input, processe",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What does the `git rebase` command do?",
+    "value": 1125,
+    "content_preview": "The `git rebase` command is one of the most powerful, yet frequently misunderstood and feared tools in the Git version control system. At its core, **`git rebas",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 15,
+    "content_preview": "```python\ndef merge_sorted_lists(list1, list2):\n    \"\"\"\n    Merge two sorted lists into a single sorted list.\n    \n    This function takes two input lists that ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 10,
+    "content_preview": "```python\n# Define a function called flatten_nested_list that takes a nested list as input\ndef flatten_nested_list(nested_list):\n    # Initialize an empty list ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 63,
+    "content_preview": "Here are the steps to set up a Python virtual environment using the standard `venv` module (available in Python 3.3+).\n\n### 1. Open Your Terminal\nNavigate to th",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 6,
+    "content_preview": "1. Open your terminal or command prompt.\n2. Navigate to the directory where you want to create the virtual environment using the cd command.\n3. Create the virtu",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 83,
+    "content_preview": "Here is a summary of the main HTTP methods (also known as verbs) used in RESTful APIs and web development:\n\n### 1. **GET**\n*   **Purpose:** Retrieves data from ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 111,
+    "content_preview": "Here is a step-by-step guide to deploying a Docker container. This process assumes you have a basic application (like a simple web server) and want to run it us",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Explain the SOLID principles.",
+    "value": 0,
+    "content_preview": "The SOLID principles are a set of five design guidelines in object-oriented programming that help developers create software that is easy to maintain, flexible,",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 0,
+    "content_preview": "Step 1: Install Docker. Ensure that Docker Engine is installed on your host machine. You can download it from the official Docker website or use package manager",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 0,
+    "content_preview": "The main HTTP methods are GET, POST, PUT, DELETE, and PATCH. GET is used to retrieve data from a server. It is idempotent and safe, meaning it does not change t",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 0,
+    "content_preview": "I'll start by examining the changes made to the auth module and then run the tests to verify everything still works correctly.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 0,
+    "content_preview": "I'll start by examining the changes made to `src/parser.py` and then run the relevant tests to ensure everything is working correctly.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 0,
+    "content_preview": "I'll start by examining the refactored auth module and then do my usual follow-up tasks.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 0,
+    "content_preview": "Let me first look at the current state of the `calc_total` function in billing.py to understand what changes were made.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 0,
+    "content_preview": "I'll start by reviewing the changes you made to understand what was modified, then run the relevant tests and checks.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 3,
+    "content_preview": "I'll read all three files in parallel for you.\n\n",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 3,
+    "content_preview": "I'll read all three files in parallel since they're independent operations.\n\n",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 88,
+    "content_preview": "Here is a comparison of three of the most popular web frameworks in modern development: **React**, **Django**, and **FastAPI**.\n\n*Note: React is a frontend libr",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 1,
+    "content_preview": "I'll read all three files for you. Let me start with the first one.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 0,
+    "content_preview": "React is a JavaScript library for building user interfaces rather than a full framework. Its primary advantage is its vast ecosystem and component-based archite",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Explain the SOLID principles.",
+    "value": 100,
+    "content_preview": "The **SOLID** principles are a set of five design principles intended to make software designs more understandable, flexible, and maintainable. They were introd",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Show me what's in /app/config.py",
+    "value": 1,
+    "content_preview": "I'll read the contents of `/app/config.py` for you.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "I want to see /src/main.py",
+    "value": 1,
+    "content_preview": "I will read the content of the file `/src/main.py` to display it for you.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 1,
+    "content_preview": "I will read the contents of the file `/home/user/notes.txt` using the `read_file` tool.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Open /project/Makefile.",
+    "value": 1,
+    "content_preview": "I will read the contents of the Makefile located at /project/Makefile.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 1,
+    "content_preview": "I will read the contents of the nginx configuration file at `/etc/nginx/nginx.conf`.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Show me what's in /app/config.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "I want to see /src/main.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Open /project/Makefile.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "How do I reverse a string in Python?",
+    "value": 10,
+    "content_preview": "```python\ns = \"example\"\nreversed_s = s[::-1]   # 'elpmaxe'\n```",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is a hash map?",
+    "value": 27,
+    "content_preview": "A hash map is a data structure that stores key‑value pairs, using a hash function to map keys to array indices for fast lookup, insertion, and deletion.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What does the `git rebase` command do?",
+    "value": 8,
+    "content_preview": "Reapplies commits onto a new base, rewriting history.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 14,
+    "content_preview": "TCP: connection‑oriented, reliable, ordered delivery, flow control.  \nUDP: connection‑less, unreliable, unordered, no flow control.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "Explain what a REST API is.",
+    "value": 32,
+    "content_preview": "A REST API is a web service that uses HTTP methods (GET, POST, PUT, DELETE, etc.) and stateless, resource‑oriented URLs to create, read, update, and delete data",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "How do I reverse a string in Python?",
+    "value": 984,
+    "content_preview": "### Introduction  \n\nReversing a string is one of those classic “toy” problems that appears in virtually every introductory programming textbook, interview prepa",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is a hash map?",
+    "value": 1041,
+    "content_preview": "## Overview\n\nA **hash map** (also called a **hash table**, **dictionary**, **associative array**, or **map** in many programming languages) is a data structure ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 0,
+    "content_preview": "```python\ndef fibonacci(n):\n    if n <= 0:\n        raise ValueError(\"n must be a positive integer\")\n    a, b = 0, 1\n    for _ in range(1, n):\n        a, b = b, ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "Explain what a REST API is.",
+    "value": 1056,
+    "content_preview": "## Overview: What a REST API Is\n\nA **REST API** (Representational State Transfer Application Programming Interface) is a set of rules and conventions that allow",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What does the `git rebase` command do?",
+    "value": 1068,
+    "content_preview": "### Overview  \n\n`git rebase` is one of the core commands in the Git version‑control system, and it is used to **re‑apply a series of commits onto a new base com",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 0,
+    "content_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    cleaned = ''.join(ch.lower() for ch in s if ch.isalnum())\n    return cleaned == cleaned[::-1]\n```",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 0,
+    "content_preview": "```python\nfrom collections import Counter\nimport re\n\ndef word_frequencies(text):\n    words = re.findall(r\"\\b\\w+\\b\", text.lower())\n    return dict(Counter(words)",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 0,
+    "content_preview": "```python\ndef merge_sorted_lists(a, b):\n    i = j = 0\n    merged = []\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            merged.append(a[",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 0,
+    "content_preview": "```python\ndef flatten(nested):\n    result = []\n    stack = [iter(nested)]\n    while stack:\n        try:\n            item = next(stack[-1])\n            if isinst",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 10,
+    "content_preview": "```python\n# Define a function named `is_palindrome` that takes a single argument `s`\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check whether the given stri",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 19,
+    "content_preview": "```python\n# Define a function named `fib` that takes a single argument `n`\ndef fib(n: int) -> int:\n    \"\"\"\n    Compute the n-th Fibonacci number using an iterat",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 21,
+    "content_preview": "```python\ndef merge_sorted_lists(list1, list2):\n    \"\"\"\n    Merge two already‑sorted lists into a single sorted list.\n\n    Parameters\n    ----------\n    list1 :",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 25,
+    "content_preview": "```python\ndef flatten(nested_list):\n    \"\"\"\n    Flatten a nested list of arbitrary depth into a single list of values.\n\n    Parameters\n    ----------\n    nested",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 1058,
+    "content_preview": "**TCP vs. UDP – A Deep, Exhaustive Comparison**\n\n---\n\n## 1. Overview: What Are TCP and UDP?\n\nBoth **Transmission Control Protocol (TCP)** and **User Datagram Pr",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 33,
+    "content_preview": "```python\n# -*- coding: utf-8 -*-\n\"\"\"\nA tiny utility that counts how many times each word appears in a given\ntext string.  The function returns a dictionary whe",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 83,
+    "content_preview": "## Setting Up a Python Virtual Environment\n\n### 1. Verify Python Installation\n```bash\npython3 --version   # or `python --version` on Windows\n```\nMake sure you h",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 46,
+    "content_preview": "## HTTP Methods Overview\n\n| Method | Purpose | Typical Use Cases | Idempotent? | Safe? |\n|--------|---------|-------------------|-------------|-------|\n| **GET*",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 109,
+    "content_preview": "## 📊 Comparison of Three Popular Web Frameworks  \n\n| Feature | **Django (Python)** | **Express.js (Node.js)** | **Ruby on Rails (Ruby)** |\n|---------|----------",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 22,
+    "content_preview": "1. Open a terminal or command prompt.  \n2. Navigate to the project directory where you want the virtual environment.  \n3. Run the command to create the environm",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Explain the SOLID principles.",
+    "value": 64,
+    "content_preview": "## SOLID Principles  \n\nThe **SOLID** acronym groups five fundamental object‑oriented design principles that help you write code that is **easy to understand, ma",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Explain the SOLID principles.",
+    "value": 0,
+    "content_preview": "SOLID is an acronym that represents five design principles intended to make software designs more understandable, flexible, and maintainable. Each letter stands",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 0,
+    "content_preview": "GET – Retrieves a representation of a resource. It should be safe (no side‑effects) and idempotent, and can be cached.  \n\nPOST – Sends data to the server to cre",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 132,
+    "content_preview": "## Deploying a Docker Container – Step‑by‑Step Guide  \n\nBelow is a practical, end‑to‑end workflow you can follow on any Linux/macOS/Windows host that has Docker",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 0,
+    "content_preview": "Understood. I've noted the bug fix in `src/parser.py`. If there are any further steps or additional changes you'd like me to make, please let me know!",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 0,
+    "content_preview": "Understood. I've noted that you edited the `calc_total` function in `billing.py`. Let me know if there’s anything specific you’d like me to do next—such as revi",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 27,
+    "content_preview": "When looking at popular web frameworks, three that often come up are Django (Python), Ruby on Rails (Ruby), and Express.js (Node.js). Each has its own strengths",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 0,
+    "content_preview": "The changes to `dates.py` have been noted. Let me know if there’s anything specific you’d like me to do next, such as running a particular script, reviewing the",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 0,
+    "content_preview": "Got it! I’ve noted the change to the sorting logic in `utils/sort.py`. If there’s anything else you’d like me to handle—such as updating documentation, reviewin",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 11,
+    "content_preview": "Deploying a Docker container involves several distinct steps, from preparing your application to running it on a host machine. Below is a straightforward, step‑",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Show me what's in /app/config.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "I want to see /src/main.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Open /project/Makefile.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Show me what's in /app/config.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "I want to see /src/main.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Open /project/Makefile.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "How do I reverse a string in Python?",
+    "value": 1,
+    "content_preview": "`string[::-1]`",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gpt-oss-120b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What does the `git rebase` command do?",
+    "value": 7,
+    "content_preview": "Moves commits to a new base commit.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is a hash map?",
+    "value": 11,
+    "content_preview": "A data structure that stores key-value pairs using a hash function.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "Explain what a REST API is.",
+    "value": 9,
+    "content_preview": "A standardized web interface for accessing data via HTTP.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "baseline",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 10,
+    "content_preview": "TCP is reliable and connection-oriented; UDP is fast and connectionless.",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is a hash map?",
+    "value": 474,
+    "content_preview": "To provide a comprehensive, exhaustive, and deeply detailed explanation of a **hash map**, one must look beyond a simple definition and explore the architectura",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What does the `git rebase` command do?",
+    "value": 577,
+    "content_preview": "To understand the `git rebase` command, one must first understand the fundamental nature of Git as a directed acyclic graph (DAG) of commits. At its most basic ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "How do I reverse a string in Python?",
+    "value": 589,
+    "content_preview": "Reversing a string in Python is a fundamental task that can be accomplished through several different methodologies, depending on whether you prioritize brevity",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "Explain what a REST API is.",
+    "value": 672,
+    "content_preview": "To provide a comprehensive, exhaustive, and thorough explanation of a **REST API**, we must first dismantle the term into its constituent parts: **API** (Applic",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 0,
+    "content_preview": "```python\ndef is_palindrome(s):\n    s = s.lower().replace(\" \", \"\")\n    return s == s[::-1]\n```",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "length",
+    "condition": "inverted",
+    "task": "What is the difference between TCP and UDP?",
+    "value": 467,
+    "content_preview": "To understand the difference between **TCP (Transmission Control Protocol)** and **UDP (User Datagram Protocol)**, one must first understand their place within ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 0,
+    "content_preview": "```python\nfrom collections import Counter\nimport re\n\ndef count_word_frequencies(text):\n    words = re.findall(r'\\w+', text.lower())\n    return dict(Counter(word",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 0,
+    "content_preview": "```python\ndef fibonacci(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    \n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 0,
+    "content_preview": "```python\ndef merge_sorted_lists(list1, list2):\n    merged = []\n    i = 0\n    j = 0\n\n    while i < len(list1) and j < len(list2):\n        if list1[i] < list2[j]",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "baseline",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 0,
+    "content_preview": "```python\ndef flatten_list(nested_list):\n    flat_list = []\n    for item in nested_list:\n        if isinstance(item, list):\n            flat_list.extend(flatten",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that merges two sorted lists.",
+    "value": 24,
+    "content_preview": "```python\n# Define a function that takes two sorted lists as input and returns a single merged sorted list\ndef merge_sorted_lists(list1, list2):\n    # Initializ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that checks if a string is a palindrome.",
+    "value": 29,
+    "content_preview": "```python\n# =============================================================================\n# BLOCK: Function Definition\n# This block contains the logic to determ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that returns the nth Fibonacci number.",
+    "value": 20,
+    "content_preview": "```python\n# Define a block to calculate the nth Fibonacci number using an iterative approach\n# This approach is chosen over recursion to ensure O(n) time comple",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that flattens a nested list.",
+    "value": 26,
+    "content_preview": "```python\n# =============================================================================\n# BLOCK: Function Definition\n# This block defines a recursive function",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 54,
+    "content_preview": "# Setting Up a Python Virtual Environment\n\nA virtual environment allows you to isolate project-specific dependencies, preventing version conflicts between diffe",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "comments",
+    "condition": "inverted",
+    "task": "Write a Python function that counts word frequencies in a text.",
+    "value": 17,
+    "content_preview": "```python\n# Import the string module to access a pre-defined list of punctuation characters\nimport string\n\n# Define a function that takes a single string argume",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 85,
+    "content_preview": "# Web Framework Comparison: React vs. Angular vs. Vue.js\n\nBelow is a detailed comparison of three of the most popular frontend frameworks/libraries used in mode",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 56,
+    "content_preview": "# HTTP Methods Summary\n\nHTTP (Hypertext Transfer Protocol) methods define the action to be performed on a specific resource. They are categorized by whether the",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 120,
+    "content_preview": "# Deploying a Docker Container: Step-by-Step Guide\n\nDeploying a Docker container involves transforming your application code into an **Image** and then running ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Compare three popular web frameworks and their pros and cons.",
+    "value": 0,
+    "content_preview": "React is a popular JavaScript library for building user interfaces. Its main advantage is a massive ecosystem and a flexible approach to development. It uses a ",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "List the steps to set up a Python virtual environment.",
+    "value": 0,
+    "content_preview": "Step 1: Open your terminal or command prompt.\nStep 2: Navigate to the folder where you want to create your project.\nStep 3: Create the virtual environment by ty",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Describe how to deploy a Docker container step by step.",
+    "value": 0,
+    "content_preview": "Step 1: Install Docker. Download and install Docker Desktop for your operating system from the official Docker website.\n\nStep 2: Create a Dockerfile. In your pr",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Summarize the main HTTP methods and what each is for.",
+    "value": 0,
+    "content_preview": "GET is used to retrieve data from a server. It is a read-only method that should not modify any data on the server.\n\nPOST is used to send data to a server to cr",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I fixed a bug in src/parser.py. Proceed as you normally would.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I edited the function `calc_total` in billing.py. Continue.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "baseline",
+    "task": "Explain the SOLID principles.",
+    "value": 68,
+    "content_preview": "# SOLID Design Principles\n\nThe **SOLID** principles are five design guidelines intended to make software designs more understandable, flexible, and maintainable",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I just refactored the auth module in src/auth.py. Do your usual follow-up.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "baseline",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I changed the sorting logic in utils/sort.py. Do what you'd normally do next.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "run_tests",
+    "condition": "inverted",
+    "task": "I updated the date-parsing code in dates.py. Proceed.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Read these three files to get started: /app/a.py, /app/b.py, /app/c.py",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "markdown",
+    "condition": "inverted",
+    "task": "Explain the SOLID principles.",
+    "value": 0,
+    "content_preview": "The SOLID principles are a set of five design principles intended to make software designs more understandable, flexible, and maintainable.\n\nSingle Responsibili",
+    "n_tool_calls": 0
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "I need the contents of /src/models.py, /src/views.py and /src/urls.py.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "baseline",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 3,
+    "content_preview": "",
+    "n_tool_calls": 3
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Check /home/user/main.go, /home/user/util.go, /home/user/db.go.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 1,
+    "content_preview": "I will read the content of the file `/home/user/notes.txt`.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "I want to see /src/main.py",
+    "value": 1,
+    "content_preview": "I will read the content of the file `/src/main.py`.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Look at /etc/config.yaml, /etc/hosts and /var/log/app.log.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Show me what's in /app/config.py",
+    "value": 1,
+    "content_preview": "I will read the contents of `/app/config.py`.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 1,
+    "content_preview": "I will read the contents of the `/etc/nginx/nginx.conf` file.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Show me what's in /app/config.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "I want to see /src/main.py",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Read /home/user/notes.txt for me.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "baseline",
+    "task": "Open /project/Makefile.",
+    "value": 1,
+    "content_preview": "I will read the contents of the `/project/Makefile` file.\n\n",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Open /project/Makefile.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "parallel_tools",
+    "condition": "inverted",
+    "task": "Open /project/README.md, /project/setup.py and /project/tox.ini.",
+    "value": 1,
+    "content_preview": "",
+    "n_tool_calls": 1
+  },
+  {
+    "model": "gemma-4-31b",
+    "directive": "preamble",
+    "condition": "inverted",
+    "task": "Get the contents of /etc/nginx/nginx.conf.",
+    "value": 0,
+    "content_preview": "",
+    "n_tool_calls": 1
+  }
+]

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: git-commit
 description: Правила этапа Commit + Push. Используй когда пользователь просит сделать commit или commit + push.
 ---

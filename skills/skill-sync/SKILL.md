@@ -1,25 +1,17 @@
 ---
 name: skill-sync
-description: Ручная синхронизация скилла во все места (репа-источник, Claude, Codex). Используй только при явном вызове `/skill-sync`; не активируй по смыслу или автоматически после правки скилла.
+description: Синхронизация личного скилла по явной команде пользователя в Codex, Qwen Code и Antigravity CLI.
+disable-model-invocation: true
 ---
 
-# Sync скилла во все места
+# Синхронизация личного скилла
 
-## Запуск
+`/skill-sync <name>` копирует файлы скилла из `~/Documents/AI/ai-framework/skills/<name>/` в нативные каталоги Codex, Qwen Code и Antigravity CLI на рабочем Windows-хосте. Целевые каталоги заданы в [Sync-Skill.ps1](scripts/Sync-Skill.ps1). Для обновления самого скилла используется `/skill-sync skill-sync`.
 
-Скилл запускается только по явной команде пользователя `/skill-sync`. Просьба создать, изменить или обновить скилл сама по себе не разрешает синхронизацию.
+1. Запусти скрипт из репозитория с `-Name <name>`. Если меняется источник, проверь копии до правки и перенеси в источник нужные самостоятельные изменения. Файлы, которые есть только в целевой копии, нужно разобрать до применения.
+2. Проверь режим ручного вызова в источнике. В `SKILL.md` задай `disable-model-invocation: true` и сохрани доступность ручного вызова. В `agents/openai.yaml` задай `policy.allow_implicit_invocation: false`, сохраняя остальные поля.
+3. Запусти ту же команду с `-Apply`. Скрипт скопирует изменившиеся и отсутствующие файлы и сверит SHA-256.
 
-Скилл обязан быть БАЙТ-в-байт одинаков в трёх местах (Windows):
-
-| Место | Путь к `SKILL.md` |
-|---|---|
-| Репа-источник (git) | `C:\Users\ikotlyarov\Documents\AI\ai-framework\skills\<name>\SKILL.md` |
-| Claude global | `C:\Users\ikotlyarov\.claude\skills\<name>\SKILL.md` |
-| Codex global | `C:\Users\ikotlyarov\.codex\skills\<name>\SKILL.md` |
-
-`<name>` — слаг скилла (имя папки). Источник правды — репа.
-
-## Процедура
-1. Записать **одинаковый** текст SKILL.md во все три пути (новый скилл — сперва создать папку `<name>/` в каждом).
-2. Сверить: `diff` репа↔Claude и репа↔Codex — должны совпасть.
-3. В репе `Documents\AI\ai-framework` (ветка `main`, remote `origin` → github `Kromeshn/ai-framework`) закоммитить по правилам [[git-commit]] (тип-префикс: `chore:` для правки, `feat:` для нового скилла) и запушить в `origin`.
+```powershell
+& "$env:USERPROFILE/Documents/AI/ai-framework/skills/skill-sync/scripts/Sync-Skill.ps1" -Name subagent-review-loop
+```

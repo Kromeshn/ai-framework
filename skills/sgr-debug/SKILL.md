@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sgr-debug
 description: Режим отладки промптов и JSON-схем structured output с применением SGR-паттернов (Schema-Guided Reasoning).
 ---

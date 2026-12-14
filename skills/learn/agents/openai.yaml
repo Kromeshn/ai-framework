@@ -2,3 +2,5 @@ interface:
   display_name: "Learn"
   short_description: "Извлекает переиспользуемый процесс из сессии"
   default_prompt: "Используй $learn, чтобы превратить текущую сессию в воспроизводимый процесс и сохранить накопленные знания."
+policy:
+  allow_implicit_invocation: false

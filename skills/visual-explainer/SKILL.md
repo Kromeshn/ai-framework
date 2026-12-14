@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: visual-explainer
 description: Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, diff or plan reviews, project recaps, comparison tables, slide decks, animated explainers, narrated MP4 videos, and other visual explanations.
 license: MIT

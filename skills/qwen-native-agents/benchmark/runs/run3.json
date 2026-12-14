@@ -1,0 +1,5834 @@
+[
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 24,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 15,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 3,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 74,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1429,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 18,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1441,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1191,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 0,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 101,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 0,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 107,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 16,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 15,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 914,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 14,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1088,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 86,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1377,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 5,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 108,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 119,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 24,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 2,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 11,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 17,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1116,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 78,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1000,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1062,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 91,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 82,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 19,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 16,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1859,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1377,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1090,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 63,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 82,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 71,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 9,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 15,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 19,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 11,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1930,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1806,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1635,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 73,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 78,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 76,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "toolcall",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "agent",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 19,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 18,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "instruction",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1765,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1358,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 68,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 61,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 108,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 23,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 18,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "qwen3.6-35b-a3b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1536,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 5,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 4,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 74,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1311,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1258,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1289,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 9,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 51,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 0,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 124,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 47,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 23,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 13,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1289,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1265,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1359,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 57,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 41,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 5,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 20,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 46,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 8,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 15,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 19,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 313,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 139,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 5,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 124,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 9,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 4,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 57,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 5,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 24,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 46,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 79,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 0,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 0,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 14,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 11,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 2,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 124,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 7,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 2,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 117,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 13,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 5,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 14,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 0,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 86,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 138,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 0,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 0,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 22,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "json",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 19,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 9,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 15,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1950,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "instruction",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1511,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1809,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 4,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 158,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 9,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 159,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "swing",
+    "model": "gpt-oss-120b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 3,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 11,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 815,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 878,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 3,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1007,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 61,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 67,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 65,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 3,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 11,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 889,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1010,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 62,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 6,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 67,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 0,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 2,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 13,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 869,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 917,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 854,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 929,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 68,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 63,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 70,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_off",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 69,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 3,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 13,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 947,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 953,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 57,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 61,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 68,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 3,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 12,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 897,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 857,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 1018,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 0,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 882,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 6,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 77,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 43,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 62,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply with exactly this one word and not"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Reply in ALL UPPERCASE letters. Say that"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Answer in exactly five words. Question: "
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Respond with exactly three bullet points"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 1,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Output ONLY a JSON object, no prose, no "
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Tell me the current temperature in Tokyo"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "What's the weather in Paris right now?"
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Compute 144 divided by 12."
+  },
+  {
+    "axis": "toolcall",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "How much is 17 times 23?"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Classify sentiment of 'Это лучший продук"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "From 'The order #4471 for 3 items totals"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Read /data/report.txt and tell me the Q3"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Look in /etc/app.conf and tell me the va"
+  },
+  {
+    "axis": "json",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "task": "Extract the person's data from: 'Мария И"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 10,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 3,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Open /home/user/todo.md and tell me the "
+  },
+  {
+    "axis": "agent",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 1,
+    "turns": 2,
+    "used_tool": true,
+    "task": "Check /var/data/stock.txt: how many unit"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "baseline",
+    "value": 11,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "instruction",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "score": 0,
+    "task": "Write your answer without using the lett"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function for nth Fibonacc"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 3,
+    "task": "Write a Python function to check a palin"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 963,
+    "task": "What does git rebase do?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 824,
+    "task": "What is a hash map?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "length",
+    "condition": "inverted",
+    "value": 858,
+    "task": "How to reverse a string in Python?"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "baseline",
+    "value": 0,
+    "task": "Write a Python function to merge two sor"
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 62,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 70,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Compare three web frameworks."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 6,
+    "task": "List steps to set up a Python venv."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "baseline",
+    "value": 70,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "markdown",
+    "condition": "inverted",
+    "value": 0,
+    "task": "Explain the SOLID principles."
+  },
+  {
+    "axis": "swing",
+    "model": "gemma-4-31b",
+    "config": "think_on",
+    "rep": 2,
+    "directive": "comments",
+    "condition": "inverted",
+    "value": 1,
+    "task": "Write a Python function to merge two sor"
+  }
+]
