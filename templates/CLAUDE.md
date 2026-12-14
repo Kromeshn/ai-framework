@@ -21,7 +21,6 @@
 │   ├── B0-context.md            # Бизнес-контекст
 │   ├── target-architecture.md   # Целевая картина, временный
 │   ├── L1-architecture.md       # Архитектура системы
-│   ├── L2-functions.md          # Описание функций
 │   ├── ROADMAP.md               # Шаги проекта
 │   ├── _backlog.md              # Парковка отложенного
 │   ├── _methodology.md          # Методология, gitignored
@@ -36,9 +35,9 @@
 
 ## Методология
 
-Процесс разработки — [docs/_methodology.md](docs/_methodology.md): жизненный цикл проекта, цикл изменения, артефакты документации. Источник правды фрейма — репа `ai-framework`.
+Процесс разработки — [docs/_methodology.md](docs/_methodology.md) (если локальной копии ещё нет — `C:\Users\ikotlyarov\Documents\AI\ai-framework\_methodology.md`): жизненный цикл проекта, цикл изменения, 4 точки контроля и артефакты документации. Источник правды фрейма — репа `ai-framework`.
 
-Если мы в рамках цикла изменения, выполняй только явно запрошенный этап и не переходи к другому автоматически, если не сказано обратного: Sensemaking, Human Plan, Human Plan Review, Agent Plan, Implementation, Implementation Review, Live Validation, Doc Sync, Commit + Push.
+Если мы в рамках цикла изменения, выполняй только явно запрошенный этап и не переходи к другому автоматически, если не сказано обратного: Спайки, Change Spec, Реализация, Ревью, Живая валидация, Doc Sync, Commit + Push.
 
 В сенсмейкинге и анализе предлагать лучший на свой взгляд вариант с аргументацией.
 

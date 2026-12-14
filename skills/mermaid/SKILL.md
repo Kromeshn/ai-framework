@@ -32,7 +32,19 @@ Do not force every idea into a flowchart. Pick the grammar whose semantics match
 - Renderer support varies for beta diagrams, C4, and ZenUML. Check the current syntax when uncertain and fail visibly rather than silently replacing the requested visualization with a weaker fallback.
 - Mermaid is for compact inline explanation, not polished interactive charts, geographic maps, or spatial UI mockups.
 
-## bb IDE renderer: mandatory frontmatter
+## Visual self-check (mandatory)
+
+After rendering or editing any non-trivial or custom-styled Mermaid diagram, inspect it visually yourself before showing it to the user: render the exact block with the Markdown PRO `mermaid.min.js` bundle (`%USERPROFILE%\.bb\plugins\cache\git\github.com\VKirill\bb-plugin-md-editor\*\node_modules\mermaid\dist\mermaid.min.js`) into a temporary HTML file in `$BB_THREAD_STORAGE`, take a PNG screenshot via headless Microsoft Edge (`msedge.exe --headless=new --disable-gpu --user-data-dir=... --window-size=1100,720 --virtual-time-budget=3000 --screenshot=...`), and inspect the PNG with `read_file` to verify alignment, wrapping, and font sizes.
+
+## Markdown PRO (`.md` files) gotchas
+
+- **No YAML frontmatter in `.md` files:** Markdown PRO's right-click visual editor activates only when the block starts directly with `flowchart` or `graph` (optional `%%` comments). Use the `--- config: ... ---` frontmatter below **only** for inline diagrams in bb chat, never in `.md` files.
+- **No `#` inside inline `style='...'` on labels:** Mermaid's `encodeEntities` runs `/style.*:\S*#.*;/g` and strips the last `;` when multiple `style='...#...'` appear on one line, breaking CSS. Use `opacity` instead of `#hex` colors.
+- **Compact secondary text (e.g. skills) inside nodes:** use `<div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>...</div>` directly after the title (without `<br/>` before `<div>` and never splitting an inline tag across `<br/>`). Using `<div>` avoids the parent `<p>` 24px line-height gap.
+- **Keep siblings in one horizontal row (`TD`):** edge labels (`-->|text|`) set Dagre `minlen = 2` and push that node down a rank. Move short qualifiers (e.g. `1–2×`) inside the node box when horizontal alignment matters.
+- **Keep dashed arrows dashed:** when styling `-.->` edges with `linkStyle`, add `stroke-dasharray:4 3` explicitly.
+
+## bb IDE renderer: mandatory frontmatter (chat only)
 
 When the diagram renders in bb chat (any bb thread), always start the mermaid block with this frontmatter. Verified root causes, do not drop pieces of it: bb initializes mermaid with font `Inter` while the app renders `Inter Variable`, so HTML labels are measured narrower than they render and get clipped (`htmlLabels: false` makes measurement and render use the same SVG font); mermaid's own state-diagram styles hardcode `opacity: 0.5` on edge-label plates, which only `themeCSS` can override (it is not in the strict-mode secure list).
 

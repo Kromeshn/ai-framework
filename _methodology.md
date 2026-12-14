@@ -1,117 +1,110 @@
 # Персональная методология Agentic Software Development
 
-## Жизненный цикл проекта
+## Карта цикла в BB
+
+*(жёлтый — Человек · фиолетовый — Neon · зелёный — Codex · голубой — Qwen / кросс-ревью; сплошные линии — управление от Бригадира, пунктир — артефакты)*
 
 ```mermaid
 flowchart TD
-    Discovery["Дискавери: транскрипты встреч, бизнес-артефакты"]
-    B0["B0-context + target-architecture"]
-    Roadmap["ROADMAP: шаги с зависимостями"]
-    Cycle["Циклы изменений"]
-    Prod["Прод-наблюдение"]
-    Backlog["_backlog: парковка отложенного"]
-    Rig["ai-framework:<br/>инструкции, шаблоны, методология, скиллы"]
+    U["Человек · 4 точки контроля"]:::human
+    M["Бригадир (Neon)<div style='font-size:11px;line-height:1.25;opacity:0.85;margin-top:2px;white-space:nowrap'>Спека · Doc Sync · Commit</div><div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>human-discovery · /change-spec</div><div style='font-size:10px;line-height:1.2;opacity:0.65;white-space:nowrap'>/doc-sync · /git-commit</div>"]:::neonBoss
+    U <--> M
 
-    Discovery --> B0 --> Roadmap --> Cycle --> Prod
-    Prod -->|дефекты, находки| Backlog
-    Backlog -->|триггер сработал| Roadmap
-    Prod -->|новый интент| Roadmap
-    Cycle -.->|проблемы в работе с AI-агентом| Rig
+    M --> S["1. Спайки<br/>(Codex)<div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>проверка гипотез</div>"]:::codex
+    M --> C["2. Кодер<br/>(Codex)<div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>/dignified-python</div>"]:::codex
+    M --> R["3. Ревьюер<br/>(Qwen / Neon)<div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>/implementation-review · 1–2×</div>"]:::qwen
+    M --> V["4. Валидатор<br/>(Codex)<div style='font-size:10px;line-height:1.2;opacity:0.65;margin-top:2px;white-space:nowrap'>/live-validation</div>"]:::codex
+
+    CS[("Change Spec<br/>docs/*.md<div style='font-size:10px;line-height:1.2;opacity:0.7;margin-top:2px'>пишет Бригадир</div>")]:::artifact -.-> C
+    CS -.-> R
+    CS -.-> V
+
+    C -.->|пишет| CODE[("Код и доки<br/>репозиторий")]:::artifact
+    R -.->|ломает| CODE
+    V -.->|гоняет| CODE
+
+    linkStyle 0,1,2,3,4 stroke:#475569,stroke-width:1.2px
+    linkStyle 5,6,7,8,9,10 stroke:#94a3b8,stroke-width:1px,stroke-dasharray:4 3
+
+    classDef human fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:2px
+    classDef neonBoss fill:#f3e8ff,stroke:#9333ea,color:#111827,stroke-width:2px
+    classDef codex fill:#dcfce7,stroke:#16a34a,color:#111827
+    classDef qwen fill:#e0f2fe,stroke:#0284c7,color:#111827
+    classDef artifact fill:#f8fafc,stroke:#cbd5e1,color:#64748b,stroke-dasharray: 3 3
 ```
 
-1. **Дискавери** — из встреч и бизнес-артефактов рождаются `B0-context.md` и `target-architecture.md`.
-2. **ROADMAP** — итеративный путь: шаги, выходы, зависимости.
-3. **Циклы изменений** — по одному шагу ROADMAP, протокол ниже.
-4. **Прод-наблюдение** — журнал и метрики прода; отсюда приходят дефекты и находки эксплуатации.
-5. **Находки** — фиксируются в `_backlog.md`, если не входят в текущий scope; при наступлении условия возврата становятся шагом ROADMAP.
+**Четыре точки контроля человека (все — в Главном треде `Neon`):**
+1. **Change Spec** — утвердить спеку и спайки → отмашка в реализацию.
+2. **Разбор ревью** — принять решение по 0–3 находкам (`🔴/🟡/⚪`) → отмашка на валидацию.
+3. **Живая валидация** — проверить таблицу фактов `Live Validation` → отмашка на `Doc Sync`.
+4. **Релиз** — явная команда на `Commit + Push`.
 
-Две петли: продуктовая улучшает продукт; процессная фиксирует проблемы в работе с AI-агентом в обвязке — репозитории [Kromeshn/ai-framework](https://github.com/Kromeshn/ai-framework) — и улучшает Agentic Software Development: разработку, в которой выполнение этапов делегируется AI-агентам, а управление циклом остаётся за пользователем.
-
-Проблема в работе с AI-агентом — ситуация, в которой действие агента расходится с намерением пользователя или правилами фреймворка и требует исправления либо дополнительного контроля. Проблема устраняется в текущем диалоге, а вывод, который должен влиять на будущую работу, фиксируется в репозитории [Kromeshn/ai-framework](https://github.com/Kromeshn/ai-framework): в инструкциях, методологии, шаблонах или скиллах. Повтор одной и той же проблемы указывает на пробел в протоколе; корректируется соответствующий артефакт.
+**Принципы цикла:**
+- Код — правда о системе; `Change Spec` — правда о намерении и валидации (пишется до кода, норма: один шаг `ROADMAP` → одна спека → один коммит).
+- Мелочи и понятные багфиксы идут мимо спеки — `Change Spec` нужен там, где цена недопонимания выше цены проработки.
+- Чем позже всплывает пропущенное решение, тем оно дороже — спорные гипотезы проверяются спайками до кода.
 
 ---
 
-## Цикл изменения
-
-Код — источник правды о текущем состоянии системы; Human Plan — источник правды о принятом намерении и критерии приёмки, пишется до кода.
-
-Норма полного цикла: один пункт ROADMAP → один Human Plan файл в `docs/` → один коммит. Цикл может длиться несколько сессий — непрерывность держит файл плана, не сессия.
-
-Состав цикла определяется пользователем с учётом цены тихой ошибки и сложности изменения.
-
-Каждый этап цикла запускается пользователем отдельно; несколько этапов объединяются только по явному указанию.
+## Жизненный цикл проекта
 
 ```mermaid
-flowchart TD
-    Sensemaking["Sensemaking"]
-    HumanPlan["Human Plan<br/>артефакт Sensemaking"]
-    HumanPlanReview["Human Plan Review<br/>опционально"]
-    AgentPlan["Agent Plan"]
-    Implementation["Implementation (agent write code)"]
-    ImplementationReview["Implementation Review: код и автотесты"]
-    LiveValidation["Live Validation: запущенное окружение"]
-    DocSync["Doc Sync + ✅ в ROADMAP"]
-    Commit["Commit + Push"]
+flowchart LR
+    D["<b>1. Дискавери</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>встречи · B0</div>"]:::human
+    RD["<b>R&D · спайки</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>experiments-log</div>"]:::spike
+    RM["<b>2. ROADMAP</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>target · вехи</div>"]:::doc
+    CY["<b>3. Цикл</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>Spec → релиз</div>"]:::cycle
+    PR["<b>4. Прод</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>метрики · идеи</div>"]:::prod
+    BL["<b>_backlog</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>триггер</div>"]:::muted
+    RIG["<b>ai-framework</b><div style='font-size:14px;line-height:1.2;opacity:0.75;margin-top:3px;white-space:nowrap'>сбой с агентом</div>"]:::muted
 
-    Sensemaking -->|результат| HumanPlan
-    HumanPlan --> AgentPlan
-    HumanPlan -.->|сложная фича| HumanPlanReview
-    HumanPlanReview -->|замечания| HumanPlan
-    HumanPlanReview -->|принято| AgentPlan
-    AgentPlan --> Implementation
-    Implementation --> ImplementationReview
-    ImplementationReview --> LiveValidation
-    LiveValidation --> DocSync
-    DocSync --> Commit
+    D --> RD
+    RD --> RM
+    D --> RM
+    RM --> CY
+    CY --> PR
+    PR --> BL
+    BL --> RM
+    PR --> RM
+    CY -.-> RIG
+
+    linkStyle 0,1,2,3,4,5,6,7 stroke:#475569,stroke-width:1.2px
+    linkStyle 8 stroke:#94a3b8,stroke-width:1.2px,stroke-dasharray:4 3
+
+    classDef human fill:#fef3c7,stroke:#d97706,color:#111827,stroke-width:1.5px
+    classDef spike fill:#e0f2fe,stroke:#0284c7,color:#111827
+    classDef doc fill:#f8fafc,stroke:#94a3b8,color:#111827
+    classDef cycle fill:#f3e8ff,stroke:#9333ea,color:#111827,stroke-width:2px
+    classDef prod fill:#dcfce7,stroke:#16a34a,color:#111827,stroke-width:1.5px
+    classDef muted fill:#f8fafc,stroke:#cbd5e1,color:#475569,stroke-dasharray: 3 3
 ```
 
-Косвенный показатель качества цикла — этап, на котором обнаруживается пропущенное решение. Чем позже возникает необходимость вернуться к Human Plan, тем выше стоимость неполноты исходной модели; ошибки реализации на Implementation Review и проблемы окружения на Live Validation остаются нормальными результатами своих этапов.
+1. **Дискавери** — из встреч и бизнес-артефактов рождаются `B0-context.md` и `target-architecture.md`.
+2. **R&D и спайки** — при неясном подходе гипотезы проверяются короткими экспериментами до боевого кода; выводы и закрытые ветки пишутся в `experiments-log.md`.
+3. **ROADMAP** — крупные вехи с измеримым выходом и зависимостями.
+4. **Циклы изменений** — по одному шагу `ROADMAP`, по схеме выше.
+5. **Прод-наблюдение и `_backlog.md`** — эксплуатация приносит дефекты и идеи; отложенное паркуется с условием возврата и возвращается в `ROADMAP`, когда триггер сработал.
 
-1. **Sensemaking** — совместный разбор до понимания: что меняется, зачем и как должно работать.
-2. **Human Plan** — артефакт Sensemaking, который фиксирует сложившуюся модель фичи: компоненты, потоки, правила, состояния, последствия и проверку. Без кода и псевдокода.
-3. **Human Plan Review** — опциональная независимая проверка плана на дыры, противоречия и неясный scope для сложных фич.
-4. **Agent Plan** — финальный технический план в чате, разрабатывается агентом в `plan mode` на основании Human Plan. Ниже уровень абстракции; можно файлы, функции, тесты, порядок внедрения. Отдельно не ревьюится.
-5. **Implementation (agent write code)** — агент пишет код по Agent Plan.
-6. **Implementation Review** — другой агент проверяет код и diff по плану и запускает автоматические тесты, не переходя к проверке в запущенном окружении.
-7. **Live Validation** — агент проверяет фичу в запущенном окружении по сценарию из Human Plan; при необходимости перезапускает контейнер или сервис.
-8. **Doc Sync** — агент синхронизирует документацию (`/doc-sync-review`) и ставит ✅ шагу в `ROADMAP.md`.
-9. **Commit + Push** — агент завершает цикл отдельным коммитом (`/git-commit`) и по явной команде пользователя отправляет его в remote.
-
-Готовность Human Plan определяется не формальной полнотой разделов, а тем, достаточно ли определена ментальная модель фичи для перехода к Agent Plan. Практические ориентиры описаны в `/human-plan`.
-
-Implementation Review проверяет diff кода. Human Plan Review — дополнительная точка контроля для сложных фич. Agent Plan отдельно не ревьюится.
-
-## Скиллы по этапам
-
-| Этап | Скилл | Агент |
-|---|---|---|
-| Human Plan | `/human-plan` | Claude |
-| Human Plan Review (опционально) | `/human-plan-review` | Codex |
-| Реализация (`.py` файлы) | `/dignified-python` | Codex |
-| Implementation Review | `/implementation-review` | Claude |
-| Синхронизация документации | `/doc-sync-review` | Claude/Codex |
-| Коммит + Push | `/git-commit` | Claude/Codex |
-
-Привязка «Агент» — типичная, не жёсткая: скиллы стоят байт-в-байт одинаково у Claude и Codex, код чаще пишет Codex.
+**Две петли улучшения:** продуктовая развивает сам проект; процессная фиксирует повторяющиеся сбои в работе с агентами прямо в обвязке ([Kromeshn/ai-framework](https://github.com/Kromeshn/ai-framework) — инструкции, методология, скиллы), чтобы одна и та же ошибка не повторялась в новых сессиях.
 
 ---
 
 ## Артефакты документации
 
 ```
-CLAUDE.md                    # Инструкции для Claude
-AGENTS.md                    # То же для Codex
+AGENTS.md                    # Правила и контекст проекта для агентов
 README.md                    # Входная дверь проекта
 INSTALLATION.md              # Установка и деплой
 docs/
 ├── B0-context.md            # Бизнес-контекст
-├── target-architecture.md   # Целевая картина, временный
+├── target-architecture.md   # Целевая картина (временный)
 ├── L1-architecture.md       # Архитектура системы
-├── L2-functions.md          # Описание функций
-├── ROADMAP.md               # Шаги проекта
+├── ROADMAP.md               # Крупные вехи проекта
 ├── _backlog.md              # Парковка отложенного
 ├── _methodology.md          # Этот файл, gitignored
-├── <feature>.md             # Human Plan цикла
+├── <feature>.md             # Change Spec цикла
+├── _drafts/
+│   └── experiments-log.md   # Реестр спайков (R&D), gitignored
 ├── Business artifacts/      # Сырьё дискавери, gitignored
 ├── Meeting Transcripts/     # Транскрипты, gitignored
 ├── Meeting Protocols/       # Протоколы встреч
@@ -121,16 +114,16 @@ docs/
 ### Постоянные (живут в `docs/`)
 
 | Файл | Содержит | Форма | Когда обновляется |
-|---|---|---|---|
-| `B0-context.md` | Бизнес-контекст: цель, домен (ключевые сущности и правила), известные ограничения | Бизнес без реализации: ни функций, ни кода | При смене бизнес-целей или scope |
-| `L1-architecture.md` | Архитектура системы: компоненты, внешние системы, потоки данных | Диаграммы композиции и потоков + таблицы эндпоинтов и зависимостей | При структурных изменениях (добавлен компонент, поменялась интеграция) |
-| `L2-functions.md` | Функции скрипта: входы, выходы, ветвления | Схема на функцию; текст — подпись (ограничение / «почему» / подводный камень), не пересказ; контракты — таблицами | После каждого изменения кода, затрагивающего контракт или логику функции |
-| `ROADMAP.md` | Шаги проекта: что делаем, выход, зависимости, статусы | Таблица шагов: что делаем / выход / статус ✅ | При дискавери и пересмотре пути; ✅ шагу при закрытии цикла |
-| `_backlog.md` | Парковка отложенного вне активного scope: риски/дефекты и идеи, у каждого пункта условие возврата | Таблица: строка на пункт, суть + условие возврата | Пункт добавляется при осознанном откладывании; уходит в работу, когда условие возврата наступило |
+| --- | --- | --- | --- |
+| `B0-context.md` | Бизнес-контекст: цель, домен, правила, ограничения | Бизнес без реализации: ни функций, ни кода | При смене бизнес-целей или scope |
+| `L1-architecture.md` | Архитектура системы: компоненты, внешние системы, потоки данных | Диаграммы композиции и потоков + таблицы эндпоинтов и зависимостей | При структурных изменениях (добавлен компонент, сменилась интеграция) |
+| `ROADMAP.md` | Крупные вехи: что делаем, измеримый выход, зависимости, статусы | Таблица шагов: что делаем / выход / статус ✅ | При дискавери и пересмотре пути; ✅ шагу при закрытии цикла |
+| `_backlog.md` | Парковка отложенного вне активного scope: риски, дефекты и идеи с условием возврата | Таблица: строка на пункт, суть + условие возврата | При осознанном откладывании; уходит в работу, когда условие возврата наступило |
 
 ### Временные
 
 | Файл | Содержит | Когда обновляется |
-|---|---|---|
-| `docs/<feature>.md` | Human Plan цикла; имя отражает суть фичи, структура задаётся `/human-plan` | Во время Sensemaking и опционального Human Plan Review; после закрытия цикла переезжает в `docs/Archive/` |
-| `target-architecture.md` | Целевая архитектура на время построения системы | По мере реализации вливается в `L1-architecture.md` и архивируется |
+| --- | --- | --- |
+| `docs/<feature>.md` | `Change Spec` цикла; формат задаётся `/change-spec` | На проработке и по итогам спайков; после закрытия цикла переезжает в `docs/Archive/` |
+| `docs/_drafts/experiments-log.md` | Реестр спайков R&D: гипотеза → замер → принято / закрыто и почему | После каждого спайка, чтобы новые сессии не повторяли закрытые ветки |
+| `target-architecture.md` | Целевая архитектура на время сборки системы | По мере реализации вливается в `L1-architecture.md` и архивируется |
