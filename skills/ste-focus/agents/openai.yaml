@@ -3,4 +3,4 @@ interface:
   short_description: "Ответ на уровне вопроса простым языком"
   default_prompt: "Используй $ste-focus 80: ответь на уровне вопроса и убери лишнее."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true
